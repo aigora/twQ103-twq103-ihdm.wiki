@@ -12,7 +12,11 @@ Hoy en día se puede observar como todo está siendo digitalizado y automatizado
 
 
 * Después de haber iniciado sesión nos encontramos un segundo menú en el que tenemos dos opciones:
+
+![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/MENU2.jpg)
+
      1. Libros: En este apartado podemos acceder a listados de libros disponibles para el préstamo. Estos libros están organizados por género literario.
+
      2. Información general: En este otro tenemos acceso a información útil para el usuario como localización y cómo llegar a nuestra biblioteca física.
  
 
