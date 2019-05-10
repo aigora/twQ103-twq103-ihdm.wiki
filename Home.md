@@ -7,7 +7,7 @@ Hoy en día se puede observar como todo está siendo digitalizado y automatizado
 
 * Cuando se inicia el programa lo primero que nos encontramos es el menú principal.Para poder acceder a nuestros servicios es necesario un registro o un inicio de sesión previo.
  A continuación un imagen representativa:
-https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/MENU1.jpg
+![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/MENU1.jpg)
 
 
 * Después de haber iniciado sesión nos encontramos un segundo menú en el que tenemos dos opciones:
