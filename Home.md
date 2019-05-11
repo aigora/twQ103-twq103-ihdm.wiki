@@ -1,8 +1,7 @@
 Welcome to the twQ103-twq103-ihdm wiki!
 #                         **BIBLIOTECA ONLINE**
 
-Hoy en día se puede observar como todo está siendo digitalizado y automatizado para prescindir de la ayuda humana en muchos ámbitos de la vida cotidiana. En este caso hemos automatizado el uso de una biblioteca. Hemos creado este programa para que al usarlo sea muy intuitivo para que cualquier persona pueda hacer uso de nuestros servicios.
-
+Hoy en día se puede observar como todo está siendo digitalizado y automatizado para prescindir de la ayuda humana en muchos ámbitos de la vida cotidiana. En este caso hemos automatizado el uso de una biblioteca. Hemos creado este programa para que al usarlo sea muy intuitivo y así hacerlo accesible a todos los públicos. 
 ## MODO DE USO
 
 * Cuando se inicia el programa lo primero que nos encontramos es el menú principal.Para poder acceder a nuestros servicios es necesario un registro o un inicio de sesión previo.
@@ -16,18 +15,22 @@ Hoy en día se puede observar como todo está siendo digitalizado y automatizado
 ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/MENU2.jpg)
 
 
-     1. Libros: En este apartado podemos acceder a listados de libros disponibles para el 
-préstamo. Estos libros están organizados por género literario.
+     1. Libros: En este apartado podemos acceder a listados de libros disponibles para el préstamo. Estos libros están organizados por género literario.
 
 ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/MENU3.jpg)
 
 
-     2. Información general: En este otro tenemos acceso a información útil para el usuario como localización y cómo llegar a nuestra biblioteca física.
+     2. Información general: En este otro tenemos acceso a información útil para el usuario como la localización y cómo llegar a nuestra biblioteca física.
 
 Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 
 ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/DiagramaDeFlujo.png)
 
+### Objetivos
+
+* En los apartados de inicio de sesión y registro hemos puesto un mínimo y un máximo de caracteres.    
+* En el caso de introducir un usuario previamente registrado se solicitará introducir otro nuevo.
+* Los usuarios registrados se van guardando en un fichero para a posteriori poder leerlo y comprobar si la información introducida es correcta.
  
 
 
