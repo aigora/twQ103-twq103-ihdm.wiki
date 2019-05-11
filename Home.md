@@ -30,6 +30,10 @@ Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 
 * En los apartados de inicio de sesión y registro hemos puesto un mínimo y un máximo de caracteres.    
 * En el caso de introducir un usuario previamente registrado se solicitará introducir otro nuevo.
+
+![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/Error.jpg)
+
+
 * Los usuarios registrados se van guardando en un fichero para a posteriori poder leerlo y comprobar si la información introducida es correcta. A continuación una demostración:
 
    ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US1.jpg)
@@ -39,6 +43,10 @@ Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 
 
    ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US3.jpg)
+
+* Cuando se selecciona un libro se genera un ticket con el título del libro y otras especificaciones:
+
+![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/TICKET.jpg)
 
 * En el caso de no querer hacer uso de ninguno de nuestros servicios o de haber finalizado se puede salir fácilmente del programa regresando al menú principal.
 
