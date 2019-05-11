@@ -40,7 +40,7 @@ Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 
    ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US3.jpg)
 
-* En el caso de no querer hacer uso de ninguno de nuestros servicios se puede salir fácilmente del programa.
+* En el caso de no querer hacer uso de ninguno de nuestros servicios o de haber finalizado se puede salir fácilmente del programa regresando al menú principal.
 
  
 
