@@ -32,8 +32,8 @@ Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 * En el caso de introducir un usuario previamente registrado se solicitará introducir otro nuevo.
 * Los usuarios registrados se van guardando en un fichero para a posteriori poder leerlo y comprobar si la información introducida es correcta. A continuación una representación:
    1. ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US1.jpg)
-   2. https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US2.jpg
-   3. https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US3.jpg
+   2. ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US2.jpg)
+   3.![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US3.jpg)
 
 
  
