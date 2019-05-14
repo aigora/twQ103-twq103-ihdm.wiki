@@ -36,13 +36,10 @@ Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 
 * Los usuarios registrados se van guardando en un fichero para a posteriori poder leerlo y comprobar si la información introducida es correcta. A continuación una demostración:
 
-   ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US1.jpg)
 
+![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/USER1.jpg)
 
-   ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US2.jpg)
-
-
-   ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/US3.jpg)
+![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/USER2.jpg)
 
 * Cuando se selecciona un libro se genera un ticket con el título del libro y otras especificaciones:
 
