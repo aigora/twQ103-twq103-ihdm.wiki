@@ -1,4 +1,4 @@
-Welcome to the twQ103-twq103-ihdm wiki!
+
 #                         **BIBLIOTECA ONLINE**
 
 Hoy en día se puede observar como todo está siendo digitalizado y automatizado para prescindir de la ayuda humana en muchos ámbitos de la vida cotidiana. En este caso hemos automatizado el uso de una biblioteca. Hemos creado este programa para que al usarlo sea muy intuitivo y así hacerlo accesible a todos los públicos. 
@@ -15,7 +15,7 @@ Hoy en día se puede observar como todo está siendo digitalizado y automatizado
 ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/MENU2.jpg)
 
 
-     1. **Libros**: En este apartado podemos acceder a listados de libros disponibles para el préstamo. Estos libros están organizados por género literario. Cuando se selecciona un género literario se imprime por pantalla un listado de libros a seleccionar por el usuario 
+     1. **Libros**: En este apartado podemos acceder a listados de libros disponibles para el préstamo. Estos libros están organizados por género literario. Cuando se selecciona un género literario se imprime por pantalla un listado de libros a seleccionar por el usuario. 
 
 ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/images/MENU3.jpg)
 
