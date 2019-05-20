@@ -26,6 +26,14 @@ Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 
 ![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/Diagrama_de_Flujo.png)
 
+Se puede observar que hemos usado ficheros para la parte de inicio de sesión y de registro. También hemos recurrido a los ficheros para poder leerlos de manera sencilla cuando queremos imprimir por pantalla algún listado de libros. En el caso de estos últimos ficheros hemos usado una estructura para no tener que estar repitiendo el código para cada género literario. A continuación una parte del código:
+
+```
+	while(fscanf(fichero2, "%s\t%s", tipoLibro[i].nombreLibro, tipoLibro[i].nombreAutor)!=EOF){//->
+		printf("\t%d\t%s\t%s\n", i, tipoLibro[i].nombreLibro, tipoLibro[i].nombreAutor);
+		i++;
+	}
+```
 ### Objetivos
 
 * En los apartados de inicio de sesión y registro hemos puesto un mínimo y un máximo de caracteres.    
