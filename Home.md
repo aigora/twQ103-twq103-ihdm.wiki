@@ -24,7 +24,7 @@ Hoy en día se puede observar como todo está siendo digitalizado y automatizado
 
 Se puede ver como funciona el programa mediante el siguiente diagrama de flujo:
 
-![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/DiagramaDeFlujo.png)
+![](https://github.com/aigora/twQ103-twq103-ihdm/blob/master/Diagrama_de_Flujo.png)
 
 ### Objetivos
 
