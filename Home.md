@@ -32,7 +32,7 @@ Se puede observar que hemos usado ficheros para la parte de inicio de sesión y 
 int libros(char nombre[], struct Libro tipoLibro[]);
 ```
 ```
-	while(fscanf(fichero2, "%s\t%s", tipoLibro[i].nombreLibro, tipoLibro[i].nombreAutor)!=EOF){//->
+	while(fscanf(fichero2, "%s\t%s", tipoLibro[i].nombreLibro, tipoLibro[i].nombreAutor)!=EOF){
 		printf("\t%d\t%s\t%s\n", i, tipoLibro[i].nombreLibro, tipoLibro[i].nombreAutor);
 		i++;
 	}
